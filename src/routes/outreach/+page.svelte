@@ -1,4 +1,4 @@
-<script>
+<!-- <script>
 	import Navbar from '../../components/navbar.svelte';
 	import Footer from '../../components/footer.svelte';
 </script>
@@ -25,4 +25,4 @@
 	</section>
 </div>
 
-<Footer />
+<Footer /> -->
