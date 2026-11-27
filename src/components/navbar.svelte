@@ -86,10 +86,21 @@
 							>Past Robots</a
 						>
 
+						<!-- <a
+							href="/outreach"
+							class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium"
+							>Outreach</a
+						> -->
+
 						<a
 							href="/Sponsorship Packet.pdf"
 							class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium"
 							>Sponsor Us!</a
+						>
+						<a 
+							href="https://whsrobotics.org/prog-docs/welcome.html"
+							class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium"
+							>Prog Docs</a
 						>
 					</div>
 				</div>
